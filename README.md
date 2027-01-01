@@ -4,7 +4,7 @@ Sobreviva à noite: a arma atira sozinha, você anda, desvia e escolhe os itens.
 
 **Site e download:** https://wtfgo200-a11y.github.io/noite-das-aboboras/
 
-- [Windows (zip)](baixar/NoiteDasAboboras-2.18-windows.zip)
-- [Android (apk)](baixar/NoiteDasAboboras-2.18.apk)
+- [Windows (zip)](baixar/NoiteDasAboboras-2.19-windows.zip)
+- [Android (apk)](baixar/NoiteDasAboboras-2.19.apk)
 
-Versão 2.18. De graça e funciona sem internet.
+Versão 2.19. De graça e funciona sem internet.

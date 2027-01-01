@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Night of Pumpkins: a noite das abóboras</title>
+<title>Noite das Abóboras</title>
 <meta name="description" content="Jogo de sobreviver à noite em pixel art. De graça pra Windows e Android.">
-<meta property="og:title" content="Night of Pumpkins">
+<meta property="og:title" content="Noite das Abóboras">
 <meta property="og:description" content="Jogo de sobreviver à noite em pixel art. De graça pra Windows e Android.">
 <meta property="og:image" content="img/jogo1.webp">
 <meta name="theme-color" content="#1a1228">
@@ -25,7 +25,7 @@ h3{font-weight:400;font-size:30px;line-height:1.15;color:#ffc24d}
 .topo{position:relative;height:min(100svh,880px);min-height:600px;overflow:hidden;background:#1a1228}
 #cena{position:absolute;left:0;bottom:0}
 .letreiro{position:absolute;left:max(5vw,calc(50vw - 620px));top:8%;width:min(590px,90vw)}
-.letreiro img{width:472px;max-width:100%;height:auto}
+.letreiro img{width:540px;image-rendering:pixelated;max-width:100%;height:auto}
 .letreiro p{font-size:26px;line-height:1.3;max-width:440px;margin:6px 0 20px 10px;color:#fff4dc;text-shadow:0 2px #1a0c14,2px 0 #1a0c14,-2px 0 #1a0c14,0 -2px #1a0c14}
 .baixar{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .b{display:inline-block;text-decoration:none;color:#fff4dc;text-shadow:0 2px #4a1408;font-size:28px;line-height:1;text-align:center;padding:4px 14px 10px;min-width:250px;border-style:solid;border-width:1px;border-image:url(img/botao.png) 14 10 8 fill/28px 20px 16px repeat stretch;border-color:transparent;padding:20px 26px 18px;transition:transform .12s steps(2)}
@@ -84,11 +84,11 @@ footer{background:#d6e3f6;color:#33406a!important;padding:22px 20px 34px!importa
 <header class="topo">
  <canvas id="cena" aria-hidden="true"></canvas>
  <div class="letreiro">
-  <h1><img src="img/logo.png" width="472" height="192" alt="Night of Pumpkins"></h1>
+  <h1><img src="img/logo.png" width="675" height="234" alt="Noite das Abóboras"></h1>
   <p>As abóboras acordaram com fome. Ande, que a arma atira sozinha.</p>
   <div class="baixar">
-   <a data-pousa="14" class="b" href="baixar/NoiteDasAboboras-2.18-windows.zip" download>Baixar pra Windows<small>zip, 79 MB</small></a>
-   <a data-pousa="14" class="b" href="baixar/NoiteDasAboboras-2.18.apk" download>Baixar pra Android<small>apk, 5 MB</small></a>
+   <a data-pousa="14" class="b" href="baixar/NoiteDasAboboras-2.19-windows.zip" download>Baixar pra Windows<small>zip, 79 MB</small></a>
+   <a data-pousa="14" class="b" href="baixar/NoiteDasAboboras-2.19.apk" download>Baixar pra Android<small>apk, 5 MB</small></a>
   </div>
  </div>
 </header>
@@ -105,20 +105,20 @@ footer{background:#d6e3f6;color:#33406a!important;padding:22px 20px 34px!importa
 </section>
 <section>
  <h2>A estrada</h2>
- <article class="lugar"><div class="q desce" data-pousa="26"><video width="1280" height="720" muted loop playsinline preload="none" poster="img/sol.webp" aria-label="Partida no campo ao pôr do sol, com abóboras e espantalhos cercando a bruxa"><source src="img/sol.mp4" type="video/mp4"></video></div><div><h3>Campos do Último Sol</h3><p>O sol parou na beira do morro e não desce mais. Aqui até o espantalho anda.</p></div></article>
+ <article class="lugar"><div class="q desce" data-pousa="26"><video width="1280" height="720" muted loop playsinline preload="none" poster="img/sol.webp" aria-label="Partida no campo ao pôr do sol, com abóboras e espantalhos cercando a freira"><source src="img/sol.mp4" type="video/mp4"></video></div><div><h3>Campos do Último Sol</h3><p>O sol vai descendo. Quando apaga de vez, até o espantalho anda.</p></div></article>
  <article class="lugar" id="arraial"><div class="q desce" data-pousa="26"><video width="1280" height="720" muted loop playsinline preload="none" poster="img/orc.webp" aria-label="Partida à noite no arraial, com orcs, tochas e lama"><source src="img/orc.mp4" type="video/mp4"></video></div><div><h3>Arraial Saqueado</h3><p>Os orcs chegaram antes da festa. Desvie da lama e fique perto da luz.</p></div></article>
  <article class="lugar"><div class="q desce" data-pousa="26"><img src="img/jogo3.webp" width="1280" height="720" loading="lazy" alt="Loja do jogo, com personagens em cartões de madeira"></div><div><h3>A volta pra casa</h3><p>Perdeu? O ouro fica com você. Troque por gente nova e por arma melhor, e tente ir mais longe.</p></div></article>
 </section>
 <section id="instalar">
  <h2>Como instalar</h2>
  <div class="passos">
-  <div class="desce" data-pousa="6"><h3>No Windows</h3><ol><li>Baixe o zip e extraia a pasta.</li><li>Abra o programa que está dentro.</li><li>Se o Windows disser que não conhece o jogo, clique em “Mais informações” e em “Executar assim mesmo”.</li></ol><a data-pousa="14" class="b" href="baixar/NoiteDasAboboras-2.18-windows.zip" download>Baixar o zip</a></div>
-  <div class="desce" data-pousa="6"><h3>No Android</h3><ol><li>Baixe o apk e toque nele.</li><li>Se o celular pedir, libere a instalação por este navegador.</li><li>Já tem uma versão antiga? Instale por cima, que o progresso continua.</li></ol><a data-pousa="14" class="b" href="baixar/NoiteDasAboboras-2.18.apk" download>Baixar o apk</a></div>
+  <div class="desce" data-pousa="6"><h3>No Windows</h3><ol><li>Baixe o zip e extraia a pasta.</li><li>Abra o programa que está dentro.</li><li>Se o Windows disser que não conhece o jogo, clique em “Mais informações” e em “Executar assim mesmo”.</li></ol><a data-pousa="14" class="b" href="baixar/NoiteDasAboboras-2.19-windows.zip" download>Baixar o zip</a></div>
+  <div class="desce" data-pousa="6"><h3>No Android</h3><ol><li>Baixe o apk e toque nele.</li><li>Se o celular pedir, libere a instalação por este navegador.</li><li>Já tem uma versão antiga? Instale por cima, que o progresso continua.</li></ol><a data-pousa="14" class="b" href="baixar/NoiteDasAboboras-2.19.apk" download>Baixar o apk</a></div>
  </div>
 </section>
 </main>
 <div class="fim"><canvas id="fuga" aria-hidden="true"></canvas></div>
-<footer>Versão 2.18. De graça e funciona sem internet.</footer>
+<footer>Versão 2.19. De graça e funciona sem internet.</footer>
 <script src="cena.js"></script>
 <script src="vento.js"></script>
 </body>
